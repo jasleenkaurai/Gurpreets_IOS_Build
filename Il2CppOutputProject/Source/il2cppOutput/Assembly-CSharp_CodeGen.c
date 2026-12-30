@@ -1,0 +1,72 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void HouseIntroSequence_Start_m060CDE6CD73BD946AF4056C1B81F755E63D8A473 (void);
+extern void HouseIntroSequence__ctor_mDBB52637B305D60692B6CEE42A2B1341B502A365 (void);
+extern void U3CStartU3Ed__5__ctor_mC2FED11C2C68B03F7F4F83CD770117313A65E995 (void);
+extern void U3CStartU3Ed__5_System_IDisposable_Dispose_mF4A1400F19B1EE15D733EA8CDDF10A3E63786741 (void);
+extern void U3CStartU3Ed__5_MoveNext_m65591DB438F59882AD5C9B39F72A1CEA5B6F1073 (void);
+extern void U3CStartU3Ed__5_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m04E8E1DC4E671BE070C60184F3F2533CD5F459D3 (void);
+extern void U3CStartU3Ed__5_System_Collections_IEnumerator_Reset_mFEFBCACCC6B22AA271B64E2855FEC8D2D3047E35 (void);
+extern void U3CStartU3Ed__5_System_Collections_IEnumerator_get_Current_m6AF3EA67A2BD239F122029C5CE9DAFFAA5F72BAA (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
+extern void Readme__ctor_mCF556C1BC2E48A3DD0B61311A3DF5890CA85E3C7 (void);
+extern void Section__ctor_mDCAF245F0724826C8A23CBFF46A822C4D42C37A8 (void);
+static Il2CppMethodPointer s_methodPointers[12] = 
+{
+	HouseIntroSequence_Start_m060CDE6CD73BD946AF4056C1B81F755E63D8A473,
+	HouseIntroSequence__ctor_mDBB52637B305D60692B6CEE42A2B1341B502A365,
+	U3CStartU3Ed__5__ctor_mC2FED11C2C68B03F7F4F83CD770117313A65E995,
+	U3CStartU3Ed__5_System_IDisposable_Dispose_mF4A1400F19B1EE15D733EA8CDDF10A3E63786741,
+	U3CStartU3Ed__5_MoveNext_m65591DB438F59882AD5C9B39F72A1CEA5B6F1073,
+	U3CStartU3Ed__5_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m04E8E1DC4E671BE070C60184F3F2533CD5F459D3,
+	U3CStartU3Ed__5_System_Collections_IEnumerator_Reset_mFEFBCACCC6B22AA271B64E2855FEC8D2D3047E35,
+	U3CStartU3Ed__5_System_Collections_IEnumerator_get_Current_m6AF3EA67A2BD239F122029C5CE9DAFFAA5F72BAA,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
+	Readme__ctor_mCF556C1BC2E48A3DD0B61311A3DF5890CA85E3C7,
+	Section__ctor_mDCAF245F0724826C8A23CBFF46A822C4D42C37A8,
+};
+static const int32_t s_InvokerIndices[12] = 
+{
+	15454,
+	15685,
+	11811,
+	15685,
+	15241,
+	15454,
+	15685,
+	15454,
+	27175,
+	15685,
+	15685,
+	15685,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	12,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
